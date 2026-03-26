@@ -1,4 +1,4 @@
-### 👋 Hello! I'm Luiz Felipe
+###  Hello! I'm Luiz Felipe
 
 (🇧🇷) [Português](https://github.com/MenesesLuiz/MenesesLuiz)
 
