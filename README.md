@@ -6,46 +6,44 @@ Software Engineering student at the **State University of Pará (UEPA)**, passio
 
 ---
 
-### 🚀 About Me
+### About Me
 
-- 🎓 **Software Engineering** at **UEPA**  
-- 🛡️ Focused on learning and working in the field of **Cybersecurity**, with interest in both offensive (pentesting, bug bounty) and defensive (cloud security, DevSecOps) areas  
-- 💻 Building practical projects using **Python**, with a focus on security and best practices  
-- 📚 Committed to continuous learning in programming, security, technical English, and personal performance  
-
----
-
-### 📌 Ongoing Projects
-
-- **Secret Project** 🌱  
-  A project focused on the environment and recycling (in progress)
+- Pursuing a Bachelor's degree in Software Engineering at **UEPA** (4/8)
+- Pursuing a degree in Cybersecurity at **FIAP** (1/4)
+- Focused on learning and working in **Cybersecurity**, with a strong interest in Cloud Security and DevSecOps
+- Developing practical projects in **Python** with a focus on security and best practices
+- Dedicated to continuous learning in programming, security, technical English, and personal performance
 
 ---
 
-### 🛠️ Technologies & Tools
+### Ongoing Projects
 
-- **Frontend:** Basic HTML, CSS, and JavaScript  
-- **Backend:** Node.js + Express  
-- **Database:** MongoDB (currently learning)  
-- **Security:** Basic concepts; studying Pentesting, Cloud Security, and DevSecOps  
-- **Others:** Git, GitHub, Linux (beginner)
+- Complete network topology design for a fictional company
 
 ---
 
-### 📫 How to Reach Me
+### Technologies & Tools
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/menesesluizf/)  
-- ✉️ Email: *menesesluizf@gmail.com*
-
----
-
-### ⚡ Fun Facts
-
-- 🌍 Interested in working with technology abroad (USA, Germany, or Japan)  
-- 📖 Always learning something new – whether it's a language, music production technique, or an automation tool
+- **Frontend:** HTML, CSS, Basic JavaScript
+- **Backend:** Python
+- **Databases:** MySQL
+- **Security:** Security Fundamentals, OWASP Top 10, Computer Networks
+- **Others:** Git, GitHub, Linux
 
 ---
 
-> *"Discipline is doing what needs to be done, even when you don’t feel like it."*
+### How to Reach Me
 
-Thanks for visiting my profile! 🚀
+- [LinkedIn](https://www.linkedin.com/in/menesesluizf/)
+- Email: *menesesluizf@gmail.com*
+
+---
+
+### Fun Facts
+
+- I am highly interested in working with technology abroad (USA, Germany, and Japan).
+- I am always learning something new, whether it is a programming language, a music production technique, or a new tech tool.
+
+---
+
+> *"Discipline is doing what needs to be done, even when you don't want to."* ```
