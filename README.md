@@ -8,8 +8,8 @@ Software Engineering student at the **State University of Pará (UEPA)**, passio
 
 ### About Me
 
-- Pursuing a Bachelor's degree in Software Engineering at **UEPA** (4/8)
-- Pursuing a degree in Cybersecurity at **FIAP** (1/4)
+- Pursuing a Bachelor's degree in Software Engineering at **UEPA** (5/8)
+- Pursuing a degree in Cybersecurity at **FIAP** (2/4)
 - Focused on learning and working in **Cybersecurity**, with a strong interest in Cloud Security and DevSecOps
 - Developing practical projects in **Python** with a focus on security and best practices
 - Dedicated to continuous learning in programming, security, technical English, and personal performance
@@ -18,7 +18,7 @@ Software Engineering student at the **State University of Pará (UEPA)**, passio
 
 ### Ongoing Projects
 
-- Complete network topology design for a fictional company
+- Bootcamp project with websocket
 
 ---
 
