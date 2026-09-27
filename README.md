@@ -16,11 +16,6 @@ Software Engineering student at the **State University of Pará (UEPA)**, passio
 
 ---
 
-### Ongoing Projects
-
-- Bootcamp project with websocket
-
----
 
 ### Technologies & Tools
 
