@@ -1,4 +1,4 @@
-<a href="https://menesesluizz.vercel.app"><img src="https://raw.githubusercontent.com/MenesesLuiz/MenesesLuiz/main/assets/banner.svg" width="100%" alt="Luiz Meneses: Software Engineering, Cyber Defense, AI Agents"/></a>
+<a href="https://menesesluizz.vercel.app"><img src="https://raw.githubusercontent.com/MenesesLuiz/MenesesLuiz/main/assets/banner.svg?v=2" width="100%" alt="Luiz Meneses: Software Engineering, Cyber Defense, AI Agents"/></a>
 
 <div align="center">
 
