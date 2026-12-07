@@ -1,44 +1,45 @@
-###  Hello! I'm Luiz Felipe
+### Hi! I'm Luiz Felipe
 
-(🇧🇷) [Português](https://github.com/MenesesLuiz/MenesesLuiz)
+🇧🇷 [Leia em português](https://github.com/MenesesLuiz/MenesesLuiz)
 
-Software Engineering student at the **State University of Pará (UEPA)**, passionate about technology, innovation, and creative solutions to real-world problems.
+**Software Engineering** student (UEPA) and **Cyber Defense** student (FIAP), intern at **Compass UOL (AI/R)** in the AWS AI FDE Agentic Payments fellowship. I build secure, auditable AI agents connected to real systems, and I develop websites as a freelancer.
 
----
-
-### About Me
-
-- Pursuing a Bachelor's degree in Software Engineering at **UEPA** (5/8)
-- Pursuing a degree in Cybersecurity at **FIAP** (2/4)
-- Focused on learning and working in **Cybersecurity**, with a strong interest in Cloud Security and DevSecOps
-- Developing practical projects in **Python** with a focus on security and best practices
-- Dedicated to continuous learning in programming, security, technical English, and personal performance
+🌐 **Portfolio:** [menesesluizz.vercel.app](https://menesesluizz.vercel.app)
 
 ---
 
+### Featured projects
 
-### Technologies & Tools
-
-- **Frontend:** HTML, CSS, Basic JavaScript
-- **Backend:** Python
-- **Databases:** MySQL
-- **Security:** Security Fundamentals, OWASP Top 10, Computer Networks
-- **Others:** Git, GitHub, Linux
-
----
-
-### How to Reach Me
-
-- [LinkedIn](https://www.linkedin.com/in/menesesluizf/)
-- Email: *menesesluizf@gmail.com*
+| Project | What it is |
+|---|---|
+| [**Context Keeper**](https://github.com/MenesesLuiz/Context-Keeper) | Open source Claude Code plugin that gives AI persistent memory: a local second brain it loads and updates on its own. |
+| [**ChatPay**](https://github.com/MenesesLuiz/Chatbot-pagamentos-MCP) | Payment chatbot with a local LLM and an MCP server: Pix and card, atomic transactions, JWT and Argon2. |
+| [**TCP Honeypot on AWS**](https://github.com/MenesesLuiz/HoneyPotTCP-AWS) | EC2 sensor that logs incoming connections to MySQL, running as a systemd service with least privilege. |
+| [**Realtime Chat**](https://github.com/MenesesLuiz/Projeto-Bootcamp-WebSockets) | Real-time WebSocket chat with a Node.js/TypeScript API and a React frontend. |
+| [**Portfolio**](https://github.com/MenesesLuiz/menesesluizz) | My personal website, built with React, GSAP and three.js. |
 
 ---
 
-### Fun Facts
+### Stack
 
-- I am highly interested in working with technology abroad (USA, Germany, and Japan).
-- I am always learning something new, whether it is a programming language, a music production technique, or a new tech tool.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black)
+
+- **AI:** LLM agents, MCP, Strands Agents, Claude Code
+- **Security:** OWASP Top 10, least-privilege AWS IAM, Wazuh, networking
 
 ---
 
-> *"Discipline is doing what needs to be done, even when you don't want to."* ```
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/menesesluizf/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:menesesluizf@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://menesesluizz.vercel.app)
